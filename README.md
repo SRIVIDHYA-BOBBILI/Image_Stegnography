@@ -1,0 +1,1 @@
+Image Steganography using C – A command-line based application that hides secret text data inside a BMP image using the Least Significant Bit (LSB) technique and also allows secure extraction of the hidden message. Implemented using file handling and bitwise operations in C.
